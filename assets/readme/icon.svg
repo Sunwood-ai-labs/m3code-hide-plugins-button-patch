@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="m3code-hide-plugins-button-patch icon">
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#16141F" stroke="#312C45" stroke-width="4" />
+  <rect x="24" y="28" width="80" height="52" rx="14" fill="#231F33" stroke="#3E3859" stroke-width="3" />
+  <line x1="38" y1="46" x2="78" y2="46" stroke="#9B93BA" stroke-width="5" stroke-linecap="round" />
+  <line x1="38" y1="62" x2="64" y2="62" stroke="#6E668C" stroke-width="5" stroke-linecap="round" />
+  <circle cx="88" cy="64" r="14" fill="#F472B6" />
+  <path d="M88 57 L88 71 M82 63 L88 57 L94 63" fill="none" stroke="#16141F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="64" y="86" width="44" height="20" rx="10" fill="#2A253D" stroke="#534A73" stroke-width="2.5" stroke-dasharray="4 3" />
+  <line x1="68" y1="104" x2="104" y2="88" stroke="#FB7185" stroke-width="4" stroke-linecap="round" />
+</svg>

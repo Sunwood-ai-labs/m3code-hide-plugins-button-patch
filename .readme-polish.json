@@ -1,0 +1,23 @@
+{
+  "readmes": ["README.md", "README.ja.md"],
+  "header": "assets/readme/header.svg",
+  "locales": {
+    "README.ja.md": {
+      "header": "assets/readme/header-ja.svg"
+    }
+  },
+  "badges": [
+    {
+      "image": "https://github.com/Sunwood-ai-labs/m3code-hide-plugins-button-patch/actions/workflows/ci.yml/badge.svg?branch=main",
+      "link": "https://github.com/Sunwood-ai-labs/m3code-hide-plugins-button-patch/actions/workflows/ci.yml"
+    },
+    {
+      "image": "https://img.shields.io/badge/Target-MiaAI--Lab%2Fm3code-F472B6?style=flat-square",
+      "link": "https://github.com/MiaAI-Lab/m3code"
+    },
+    {
+      "image": "https://img.shields.io/badge/License-MIT-60A5FA?style=flat-square",
+      "link": "https://github.com/Sunwood-ai-labs/m3code-hide-plugins-button-patch/blob/main/LICENSE"
+    }
+  ]
+}
