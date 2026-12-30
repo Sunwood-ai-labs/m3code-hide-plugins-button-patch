@@ -23,6 +23,36 @@
 
 </div>
 
+## 📱 同じ位置を押すとどうなる？
+
+幅390pxで送信ボタンの中央をクリックしました。ピンクの送信ボタンの下半分に注目してください。
+
+**適用前**　Plugins が開き、送信は0件でした。
+
+<a href="assets/readme/ja-before-detail.png"><img src="assets/readme/ja-before-detail.png" alt="Plugins が送信ボタンの下半分を覆う" width="560" /></a>
+
+**適用後**　入力したメッセージが1件、ローカルのテスト環境に届きました。
+
+<a href="assets/readme/ja-after-detail.png"><img src="assets/readme/ja-after-detail.png" alt="送信ボタンの矢印全体が見える" width="560" /></a>
+
+### チャット画面全体
+
+左が適用前、右が適用後です。画像を選ぶと原寸で開きます。
+
+<p><a href="assets/readme/ja-before.png"><img src="assets/readme/ja-before.png" alt="適用前の会話画面" width="48%" /></a> <a href="assets/readme/ja-after.png"><img src="assets/readme/ja-after.png" alt="適用後の会話画面" width="48%" /></a></p>
+
+### PCでの表示
+
+幅1280pxでは、適用前から送信ボタンと Plugins が離れています。どちらも同じ位置（931, 799）で1件ずつ送信できました。
+
+<a href="assets/readme/ja-pc-before.png"><img src="assets/readme/ja-pc-before.png" alt="PCでの適用前" width="100%" /></a>
+
+<a href="assets/readme/ja-pc-after.png"><img src="assets/readme/ja-pc-after.png" alt="PCでの適用後" width="100%" /></a>
+
+**撮影条件**　M3 Code `b04a1049` の実際のチャット画面を、架空の開発会話とローカルのテスト接続で描画しました。390 × 844 と 1280 × 844、ズーム100%、DPR 2、Iris ダークを使用。狭幅では入力欄を展開し、同じ文を入力して（351, 801）をクリックしました。実サーバーやモデルには送信していません。
+
+全プロジェクト・全環境で、Settings → Labs の「Boring sidebar (group by project)」をオン、「Two-line folder rows」をオフにしました。
+
 ## ✨ 概要
 
 [MiaAI-Lab/m3code](https://github.com/MiaAI-Lab/m3code) の `M3PluginSlotHost` は、画面右下に `position: fixed; bottom: 14px; right: 16px; z-index: 50` でフローティングの `Plugins` ボタンを表示します。モバイルブラウザや狭いウィンドウ幅ではチャット入力欄の送信ボタンに重なり、誤タップの原因になります。
@@ -93,6 +123,7 @@ m3code-hide-plugins-button-patch/
 ├── .github/workflows/ci.yml           # パッチ・スクリプト構文・README 検証 CI
 ├── .readme-polish.json                # README 構成・アセット検証マニフェスト
 ├── assets/readme/
+│   ├── *.png                          # 英日版の実画面比較
 │   ├── icon.svg                       # フラットジオメトリックアイコン
 │   ├── header.svg                     # 英語版 README ヘッダーバナー
 │   └── header-ja.svg                  # 日本語版 README ヘッダーバナー
@@ -119,3 +150,5 @@ git apply --stat patches/hide-plugins-button.patch
 ## 📄 ライセンス
 
 [MIT License](LICENSE) のもとで公開しています。
+
+画面の出典 [M3 Code](https://github.com/MiaAI-Lab/m3code/tree/b04a1049af3a1d33ac37f7da6d01d90894575278) · [MIT](https://github.com/MiaAI-Lab/m3code/blob/b04a1049af3a1d33ac37f7da6d01d90894575278/LICENSE) · © 2026 T3 Tools Inc. and MiaAI-Lab.

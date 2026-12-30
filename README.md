@@ -23,6 +23,36 @@
 
 </div>
 
+## 📱 One click, two outcomes
+
+At 390 px wide, we clicked the center of the pink Send button. Look at the lower half of the button.
+
+**Before**　Plugins opened. No message was sent.
+
+<a href="assets/readme/en-before-detail.png"><img src="assets/readme/en-before-detail.png" alt="Plugins covers the lower half of Send" width="560" /></a>
+
+**After**　The local test environment received one message with the text shown.
+
+<a href="assets/readme/en-after-detail.png"><img src="assets/readme/en-after-detail.png" alt="The entire Send arrow is visible" width="560" /></a>
+
+### Full chat view
+
+Before is on the left and after is on the right. Select an image to open it at full size.
+
+<p><a href="assets/readme/en-before.png"><img src="assets/readme/en-before.png" alt="Chat before the patch" width="48%" /></a> <a href="assets/readme/en-after.png"><img src="assets/readme/en-after.png" alt="Chat after the patch" width="48%" /></a></p>
+
+### Desktop view
+
+At 1280 px, Plugins was already clear of Send. Clicking (931, 799) sent one message in each run.
+
+<a href="assets/readme/en-pc-before.png"><img src="assets/readme/en-pc-before.png" alt="Desktop before the patch" width="100%" /></a>
+
+<a href="assets/readme/en-pc-after.png"><img src="assets/readme/en-pc-after.png" alt="Desktop after the patch" width="100%" /></a>
+
+**Capture setup**　M3 Code `b04a1049` rendered its chat components with a fictional coding conversation and a local test connection. Both runs used Iris dark, 100% zoom and DPR 2 at 390 × 844 and 1280 × 844. At the narrow width we expanded the composer, entered identical text and clicked (351, 801). No server or model received a message.
+
+In Settings → Labs, **Boring sidebar (group by project)** was on and **Two-line folder rows** was off for all projects across all environments.
+
 ## ✨ Overview
 
 In [MiaAI-Lab/m3code](https://github.com/MiaAI-Lab/m3code), `M3PluginSlotHost` renders a fixed floating `Plugins` pill at `bottom: 14px; right: 16px; z-index: 50`. On mobile browsers and narrow windows, that button sits directly over the chat composer's Send button and causes accidental taps.
@@ -93,6 +123,7 @@ m3code-hide-plugins-button-patch/
 ├── .github/workflows/ci.yml           # Patch, script syntax, and README lint CI
 ├── .readme-polish.json                # README layout and asset lint manifest
 ├── assets/readme/
+│   ├── *.png                          # English and Japanese comparison screenshots
 │   ├── icon.svg                       # Flat geometric project icon
 │   ├── header.svg                     # English README header banner
 │   └── header-ja.svg                  # Japanese README header banner
@@ -119,3 +150,5 @@ git apply --stat patches/hide-plugins-button.patch
 ## 📄 License
 
 Released under the [MIT License](LICENSE).
+
+Interface source [M3 Code](https://github.com/MiaAI-Lab/m3code/tree/b04a1049af3a1d33ac37f7da6d01d90894575278) · [MIT](https://github.com/MiaAI-Lab/m3code/blob/b04a1049af3a1d33ac37f7da6d01d90894575278/LICENSE) · © 2026 T3 Tools Inc. and MiaAI-Lab.
