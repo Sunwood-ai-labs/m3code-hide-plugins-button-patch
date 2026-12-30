@@ -32,7 +32,7 @@
     <text x="324" y="104" text-anchor="middle" font-size="13" font-weight="600" fill="#F472B6" letter-spacing="0.8">M3 CODE UI PATCH</text>
 
     <text x="232" y="168" font-size="40" font-weight="700" fill="#FAFAFC">m3code-hide-plugins-button-patch</text>
-    <text x="232" y="212" font-size="20" font-weight="400" fill="#C4BDD9">Remove the floating bottom-right Plugins pill that overlaps the composer Send button.</text>
+    <text x="232" y="212" font-size="20" font-weight="400" fill="#C4BDD9">Keep Plugins clear of the Send button on narrow screens.</text>
 
     <!-- Feature pills -->
     <rect x="232" y="246" width="196" height="36" rx="18" fill="#1F1B2E" stroke="#3C3459" stroke-width="1.5" />
